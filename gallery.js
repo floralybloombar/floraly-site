@@ -38,8 +38,8 @@ window.FLORALY_INSTAGRAM = {
     "assets/galerie-2.jpg",
     "assets/galerie-1.jpg",
     "assets/galerie-6.jpg",
-    "assets/galerie-3.jpg",
-    "assets/galerie-9.jpg",
-    "assets/galerie-5.jpg"
+    "assets/instagram-1.jpg",
+    "assets/instagram-2.jpg",
+    "assets/instagram-3.jpg"
   ]
 };
