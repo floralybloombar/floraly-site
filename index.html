@@ -179,9 +179,9 @@
     align-items:center;
   }
   .hero-title{
-    font-size:clamp(3.4rem,9vw,6.4rem);
+    font-size:clamp(2.8rem,6.4vw,4.9rem);
     font-weight:600;
-    line-height:.92;
+    line-height:1;
     letter-spacing:-.01em;
     color:var(--rose-deep);
     text-wrap:balance;
@@ -250,7 +250,16 @@
     color:rgba(46,38,33,.55);position:relative;overflow:hidden;
   }
   .ig-tile svg{width:34%;height:34%;opacity:.85;}
-  .ig-note{margin-top:16px;font-size:.82rem;color:var(--bark-soft);font-style:italic;}
+  .ig-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .ig-tile:hover img{transform:scale(1.05);}
+  .ig-hover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(122,58,80,.42);color:#fff;opacity:0;transition:opacity .25s ease;}
+  .ig-tile:hover .ig-hover,.ig-tile:focus-visible .ig-hover{opacity:1;}
+  .ig-hover svg{width:34px;height:34px;}
+  .ig-handle{margin-top:10px;font-weight:700;letter-spacing:.04em;}
+  .ig-handle a{color:var(--rose);text-decoration:none;}
+  .ig-handle a:hover{color:var(--rose-deep);}
+  .ig-btn{margin-top:30px;display:inline-flex;align-items:center;gap:10px;}
+  .ig-btn svg{width:20px;height:20px;}
 
   /* ---------- cta banner ---------- */
   .cta-banner{background:var(--rose-deep);color:var(--linen);text-align:center;padding:clamp(56px,8vw,90px) 0;}
@@ -269,10 +278,6 @@
   .value-card{
     padding:28px 20px;border-radius:22px;background:var(--linen);
     box-shadow:0 16px 30px -24px rgba(157,90,110,0.5);
-  }
-  .value-card::before{
-    content:"🌸";display:block;width:34px;height:34px;
-    font-size:26px;line-height:34px;margin-bottom:16px;
   }
   .value-card h3{font-size:1.1rem;margin-bottom:10px;}
   .value-card p{font-size:.92rem;color:var(--bark-soft);line-height:1.6;}
@@ -696,6 +701,9 @@
   var NAV_ORDER = ["home","concept","experiences","private","corporate","gallery","journal","about","contact"];
   var ARTICLES = (window.FLORALY_JOURNAL || []).slice();
   var GALLERY = (window.FLORALY_GALLERY || []).slice();
+  var IG = window.FLORALY_INSTAGRAM || { handle:"floraly.bloombar", photos:[] };
+  var IG_URL = "https://www.instagram.com/" + IG.handle + "/";
+  var IG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
 
   var CONTENT = {
     fr: {
@@ -703,6 +711,7 @@
       nav:{home:"Accueil",concept:"Notre concept",experiences:"Nos expériences",private:"Événements privés",corporate:"Corporatif",gallery:"Galerie",journal:"Le Journal",about:"À propos",contact:"Contact",book:"Réserver"},
       home:{
         heroEyebrow:"Bar à fleurs mobile — Grand Montréal",
+        heroTitle:"Bienvenue chez Floraly",
         heroSub:"Expériences florales",
         heroTagline:"Des fleurs à votre image.",
         heroText:"Une expérience créative et immersive où vos invités créent leur propre bouquet, partagent un moment unique et repartent avec une création qui leur ressemble.",
@@ -731,7 +740,7 @@
         whyTitle:"Créatif. Personnalisé. Mémorable.",
         why:["Une expérience interactive","Entièrement personnalisable","Un concept esthétique et unique","Un bar à fleurs mobile","Une activité qui rassemble"],
         igTitle:"Suivez l'univers FLORALY",
-        igNote:"Aperçu — connectez votre flux Instagram ici.",
+        igButton:"Nous suivre sur Instagram",
         ctaBannerTitle:"Créons quelque chose de floral.",
         ctaBannerText:"Vous planifiez un événement? Parlons-en.",
         ctaBannerBtn:"Planifions votre expérience"
@@ -932,6 +941,7 @@
       nav:{home:"Home",concept:"Our Concept",experiences:"Experiences",private:"Private Events",corporate:"Corporate",gallery:"Gallery",journal:"The Journal",about:"About",contact:"Contact",book:"Book Now"},
       home:{
         heroEyebrow:"Mobile Bloom Bar — Greater Montréal",
+        heroTitle:"Welcome to Floraly",
         heroSub:"Floral Experiences",
         heroTagline:"Flowers, your way.",
         heroText:"A creative, immersive experience where your guests build their own bouquet, share a one-of-a-kind moment, and leave with a creation that's truly theirs.",
@@ -960,7 +970,7 @@
         whyTitle:"Creative. Personal. Memorable.",
         why:["An interactive experience","Fully customizable","A distinctive, beautiful concept","A mobile Bloom Bar","An activity that brings people together"],
         igTitle:"Follow the FLORALY world",
-        igNote:"Preview — connect your Instagram feed here.",
+        igButton:"Follow us on Instagram",
         ctaBannerTitle:"Let's create something floral.",
         ctaBannerText:"Planning an event? Let's talk.",
         ctaBannerBtn:"Let's Plan Your Experience"
@@ -1259,7 +1269,7 @@
     var html = '';
     html += '<section class="hero"><div class="container hero-grid">';
     html += '<div>';
-    html += '<h1 class="hero-title">FLORALY</h1>';
+    html += '<h1 class="hero-title">'+h.heroTitle+'</h1>';
     html += '<div class="hero-sub">'+h.heroSub+'</div>';
     html += '<p class="hero-tagline">'+h.heroTagline+'</p>';
     html += '<p class="lead">'+h.heroText+'</p>';
@@ -1305,10 +1315,15 @@
 
     html += '<section class="block"><div class="container center">';
     html += '<h2>'+h.igTitle+'</h2>';
+    html += '<p class="ig-handle"><a href="'+IG_URL+'" target="_blank" rel="noopener">@'+IG.handle+'</a></p>';
     html += '<div class="ig-grid">';
     var tiles = ['var(--blossom)','var(--champagne)','var(--sage-soft)','var(--rose)','var(--blossom-deep)','var(--sage)'];
-    tiles.forEach(function(c){ html += '<div class="ig-tile" style="background:'+c+';color:rgba(255,255,255,.75)">'+icon('leaf')+'</div>'; });
-    html += '</div><p class="ig-note">'+h.igNote+'</p>';
+    tiles.forEach(function(c, i){
+      var src = IG.photos[i];
+      if(src){ html += '<a class="ig-tile" href="'+IG_URL+'" target="_blank" rel="noopener" aria-label="Instagram @'+IG.handle+'"><img src="'+src+'" alt="" loading="lazy" decoding="async"><span class="ig-hover">'+IG_ICON+'</span></a>'; }
+      else { html += '<a class="ig-tile" href="'+IG_URL+'" target="_blank" rel="noopener" aria-label="Instagram @'+IG.handle+'" style="background:'+c+';color:rgba(255,255,255,.75)">'+icon('leaf')+'</a>'; }
+    });
+    html += '</div><a class="btn btn-outline ig-btn" href="'+IG_URL+'" target="_blank" rel="noopener">'+IG_ICON+' '+h.igButton+'</a>';
     html += '</div></section>';
 
     html += '<section class="cta-banner"><div class="container">';
@@ -1765,7 +1780,7 @@
     NAV_ORDER.slice(0,8).forEach(function(p){ html += '<button data-nav="'+p+'">'+t.nav[p]+'</button>'; });
     html += '</div></div>';
     html += '<div><h4>'+f.contactHeading+'</h4><div class="footer-links"><span style="display:block;padding:5px 0;color:rgba(238,226,219,.75);">'+f.area+'</span><a href="mailto:'+t.contact.sideEmail+'" style="display:block;padding:5px 0;color:rgba(238,226,219,.75);text-decoration:none;">'+t.contact.sideEmail+'</a></div></div>';
-    html += '<div><h4>'+f.followHeading+'</h4><div class="footer-links"><button data-nav="contact">'+t.home.ctaBannerBtn+'</button></div></div>';
+    html += '<div><h4>'+f.followHeading+'</h4><div class="footer-links"><a href="'+IG_URL+'" target="_blank" rel="noopener" style="display:block;padding:5px 0;color:rgba(238,226,219,.75);text-decoration:none;">Instagram @'+IG.handle+'</a><button data-nav="contact">'+t.home.ctaBannerBtn+'</button></div></div>';
     grid.innerHTML = html;
     document.getElementById('footerBottom').innerHTML =
       '<span>&copy; '+new Date().getFullYear()+' FLORALY. '+f.rights+'</span>';

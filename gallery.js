@@ -24,3 +24,22 @@ window.FLORALY_GALLERY = [
   { src: "assets/galerie-8.jpg", alt: { fr: "Des mains composent un bouquet d'œillets et de roses", en: "Hands arranging a bouquet of carnations and roses" } },
   { src: "assets/galerie-9.jpg", alt: { fr: "Pochette kraft garnie d'œillets et de roses, ruban crème", en: "Kraft pouch filled with carnations and roses, cream ribbon" } }
 ];
+
+/*
+  INSTAGRAM (section « Suivez l'univers FLORALY » sur la page d'accueil)
+
+  - handle : le nom du compte, sans le @
+  - photos : les 6 photos affichées. Chaque photo mène au compte Instagram.
+             Mettez le chemin de n'importe quelle photo du dossier "assets".
+*/
+window.FLORALY_INSTAGRAM = {
+  handle: "floraly.bloombar",
+  photos: [
+    "assets/galerie-2.jpg",
+    "assets/galerie-1.jpg",
+    "assets/galerie-6.jpg",
+    "assets/galerie-3.jpg",
+    "assets/galerie-9.jpg",
+    "assets/galerie-5.jpg"
+  ]
+};
