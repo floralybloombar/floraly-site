@@ -22,7 +22,13 @@ window.FLORALY_GALLERY = [
   { src: "assets/galerie-6.jpg", alt: { fr: "Gerberas, rose et œillet réunis dans une main", en: "Gerberas, a rose and a carnation gathered in one hand" } },
   { src: "assets/galerie-7.jpg", alt: { fr: "Deux bouquets FLORALY : pochette kraft et emballage transparent avec carte", en: "Two FLORALY bouquets: kraft pouch and clear wrap with a card" } },
   { src: "assets/galerie-8.jpg", alt: { fr: "Des mains composent un bouquet d'œillets et de roses", en: "Hands arranging a bouquet of carnations and roses" } },
-  { src: "assets/galerie-9.jpg", alt: { fr: "Pochette kraft garnie d'œillets et de roses, ruban crème", en: "Kraft pouch filled with carnations and roses, cream ribbon" } }
+  { src: "assets/galerie-9.jpg", alt: { fr: "Pochette kraft garnie d'œillets et de roses, ruban crème", en: "Kraft pouch filled with carnations and roses, cream ribbon" } },
+  { src: "assets/galerie-10.jpg", alt: { fr: "Le Bloom Bar garni d'œillets, de roses, d'alstroemerias et de gypsophile dans des tons de pêche et de fuchsia", en: "The Bloom Bar filled with carnations, roses, alstroemeria and baby's breath in peach and fuchsia tones" } },
+  { src: "assets/galerie-11.jpg", alt: { fr: "Une main tient un petit bouquet de rose, d'œillet et de gypsophile dans une pochette kraft FLORALY", en: "A hand holding a small bouquet of rose, carnation and baby's breath in a FLORALY kraft cone" } },
+  { src: "assets/galerie-12.jpg", alt: { fr: "Bouquet dans une pochette kraft FLORALY avec ruban crème et carte « Et si les fleurs devenaient une expérience? »", en: "Bouquet in a FLORALY kraft pouch with a cream ribbon and a card reading “What if flowers became an experience?”" } },
+  { src: "assets/instagram-2.jpg", alt: { fr: "Alstroemerias, œillets et roses du Bloom Bar devant un miroir en arche", en: "Alstroemeria, carnations and roses from the Bloom Bar in front of an arched mirror" } },
+  { src: "assets/galerie-13.jpg", alt: { fr: "La table de création : pochettes kraft, rubans, sécateurs et cartes FLORALY", en: "The creation table: kraft pouches, ribbons, pruning shears and FLORALY cards" } },
+  { src: "assets/galerie-14.jpg", alt: { fr: "Deux personnes préparent un bouquet dans une pochette kraft devant une grande fenêtre", en: "Two people putting together a bouquet in a kraft pouch by a large window" } }
 ];
 
 /*
