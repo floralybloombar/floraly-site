@@ -322,15 +322,15 @@
   .brand-box .chip-list{justify-content:center;}
 
   /* about */
-  .founders-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;margin-top:50px;}
-  .founder-card{text-align:center;}
-  .founder-photo{
-    width:150px;height:150px;border-radius:50%;margin:0 auto 20px;
-    display:flex;align-items:center;justify-content:center;
-    font-family:var(--font-display);font-size:2.6rem;color:var(--linen);
+  .founders-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:50px;align-items:start;}
+  .founder-card{
+    text-align:left;background:var(--linen);border-radius:26px;
+    padding:clamp(28px,4vw,44px);box-shadow:0 18px 34px -26px rgba(157,90,110,0.5);
   }
-  .founder-card h3{font-size:1.3rem;margin-bottom:6px;}
-  .founder-card p{color:var(--bark-soft);font-size:.94rem;font-style:italic;}
+  .founder-card h3{font-size:clamp(1.7rem,3vw,2.1rem);margin-bottom:22px;}
+  .founder-card h3::after{content:"";display:block;width:44px;height:2px;background:var(--rose);margin-top:14px;}
+  .founder-card p{color:var(--bark-soft);font-size:1rem;line-height:1.8;font-style:normal;margin:0 0 1em;}
+  .founder-card p:last-child{margin-bottom:0;}
 
   /* contact / form */
   .contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:start;}
@@ -449,7 +449,7 @@
     .mv-grid{grid-template-columns:1fr;}
     .tier-grid{grid-template-columns:1fr;}
     .check-list{grid-template-columns:1fr;}
-    .founders-grid{grid-template-columns:1fr;max-width:340px;margin-left:auto;margin-right:auto;}
+    .founders-grid{grid-template-columns:1fr;}
     .contact-grid{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr 1fr;}
   }
@@ -860,8 +860,16 @@
         ],
         foundersTitle:"Les fondatrices",
         founders:[
-          {name:"Asmaa",bio:"Bio à venir.",bg:"var(--rose)"},
-          {name:"Ibtissam",bio:"Bio à venir.",bg:"var(--sage)"}
+          {name:"Asmaa",bio:[
+            "Asmaa est une personne créative, attentionnée et ambitieuse qui aime les belles choses, les petits détails et les moments qui font du bien. Elle aime imaginer, créer et donner vie à de nouvelles idées. Elle accorde beaucoup d’importance à l’esthétique et aime apporter une touche de douceur et de beauté dans le quotidien.",
+            "Avec Floraly, elle souhaite créer bien plus qu’un atelier floral : un espace chaleureux où les gens peuvent ralentir, s’exprimer à travers leur créativité et repartir avec un petit bonheur entre les mains. Ce qu’elle aime particulièrement, c’est voir chacun créer son bouquet à son image et transformer un simple moment en un beau souvenir.",
+            "Sa fleur préférée est le lilas, pour sa délicatesse, son parfum et sa beauté naturelle. Elle trouve qu’il représente parfaitement l’univers de Floraly : doux, élégant et rempli de poésie."
+          ]},
+          {name:"Ibtissam",bio:[
+            "Ibtissam est une personne souriante et positive qui aime profiter des petits plaisirs de la vie, découvrir de nouvelles choses et surtout, partager de beaux moments avec les gens qui l’entourent. Elle aime mettre de la couleur dans le quotidien et croit que chaque occasion, petite ou grande, mérite d’être célébrée. Son parcours en ressources humaines a d’ailleurs nourri son intérêt pour les relations humaines et les liens qui nous unissent.",
+            "Avec Floraly, elle souhaite faire bien plus que partager son amour des fleurs : elle veut offrir une véritable pause dans le quotidien. Ce qu’elle aime particulièrement, c’est le côté presque thérapeutique de l’expérience, ce moment où l’on décroche de sa routine, où l’on prend du temps pour soi et où l’on se laisse porter par la créativité, loin du rythme du quotidien.",
+            "Sa fleur préférée est l’hibiscus, pour sa beauté exotique, sa féminité et les nombreux bienfaits qu’on lui reconnaît."
+          ]}
         ]
       },
       contact:{
@@ -1090,8 +1098,16 @@
         ],
         foundersTitle:"The Founders",
         founders:[
-          {name:"Asmaa",bio:"Bio coming soon.",bg:"var(--rose)"},
-          {name:"Ibtissam",bio:"Bio coming soon.",bg:"var(--sage)"}
+          {name:"Asmaa",bio:[
+            "Asmaa is a creative, caring and ambitious person who loves beautiful things, small details and the moments that make you feel good. She loves to imagine, create and bring new ideas to life. Aesthetics matter deeply to her, and she enjoys bringing a touch of softness and beauty to everyday life.",
+            "With Floraly, she wants to create much more than a floral workshop: a warm space where people can slow down, express themselves through their creativity and leave with a little happiness in their hands. What she loves most is watching everyone create a bouquet in their own image and turn a simple moment into a beautiful memory.",
+            "Her favourite flower is the lilac, for its delicacy, its fragrance and its natural beauty. She feels it perfectly represents the world of Floraly: soft, elegant and full of poetry."
+          ]},
+          {name:"Ibtissam",bio:[
+            "Ibtissam is a smiling, positive person who enjoys life’s little pleasures, discovering new things and, above all, sharing beautiful moments with the people around her. She loves to add colour to everyday life and believes that every occasion, big or small, deserves to be celebrated. Her background in human resources has also fed her interest in human relationships and the bonds that connect us.",
+            "With Floraly, she wants to do much more than share her love of flowers: she wants to offer a true pause in daily life. What she loves most is the almost therapeutic side of the experience, that moment when you disconnect from your routine, take time for yourself and let creativity carry you away, far from the pace of everyday life.",
+            "Her favourite flower is the hibiscus, for its exotic beauty, its femininity and the many benefits it is known for."
+          ]}
         ]
       },
       contact:{
@@ -1510,8 +1526,9 @@
     html += '<h2 class="center">'+a.foundersTitle+'</h2>';
     html += '<div class="founders-grid">';
     a.founders.forEach(function(f){
-      html += '<div class="founder-card"><div class="founder-photo" style="background:'+f.bg+';">'+f.name.charAt(0)+'</div>';
-      html += '<h3>'+f.name+'</h3><p>'+f.bio+'</p></div>';
+      html += '<div class="founder-card"><h3>'+f.name+'</h3>';
+      f.bio.forEach(function(para){ html += '<p>'+para+'</p>'; });
+      html += '</div>';
     });
     html += '</div></div></section>';
     return html;
