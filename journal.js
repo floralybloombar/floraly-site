@@ -210,5 +210,72 @@ window.FLORALY_JOURNAL = [
         "After all, at Floraly, the most beautiful bouquets are the ones that tell something about you."
       ]
     }
+  },
+  {
+    slug: "le-flower-bar-une-experience-qui-rassemble",
+    fr: {
+      title: "Le flower bar : une expérience qui rassemble",
+      desc: "Plus qu’une installation florale, le flower bar invite chacun à créer son propre bouquet et à partager un moment unique.",
+      body: [
+        "Et si, au lieu d’offrir simplement des fleurs à vos invités, vous leur proposiez de les créer eux-mêmes ?",
+        "Le flower bar est bien plus qu’une jolie installation florale. C’est une expérience interactive qui invite chacun à laisser parler sa créativité, à découvrir l’univers des fleurs et à repartir avec un bouquet composé de ses propres mains.",
+        "Que ce soit pour un anniversaire, un bridal shower, un mariage ou un événement corporatif, le flower bar apporte une touche originale et mémorable à toutes les occasions.",
+        "## Une activité qui sort de l’ordinaire",
+        "Lorsqu’on organise un événement, on souhaite créer une ambiance où les invités se sentent bien et vivent de beaux moments. Le flower bar s’inscrit parfaitement dans cette idée.",
+        "Chacun prend le temps de choisir ses fleurs, de jouer avec les couleurs et d’assembler son propre bouquet. Aucune expérience n’est nécessaire : il suffit de se laisser guider par son imagination.",
+        "## Créer, échanger et partager",
+        "Ce qui rend le flower bar si spécial, c’est aussi ce qui se passe autour.",
+        "On échange des idées, on découvre les créations des autres, on s’inspire et on prend plaisir à créer ensemble. C’est une belle façon de briser la routine, de favoriser les échanges et d’ajouter une dimension humaine à un événement.",
+        "## Une expérience pour toutes les occasions",
+        "L’un des grands avantages du flower bar est sa polyvalence. Il s’adapte à différents événements, ambiances et envies.",
+        "Quelques occasions parfaites pour accueillir un flower bar :",
+        "<strong>Bridal shower et enterrement de vie de jeune fille :</strong> une activité créative à partager entre amies.",
+        "<strong>Mariage :</strong> un souvenir fleuri et personnalisé pour les invités.",
+        "<strong>Anniversaire :</strong> une activité rassembleuse qui ajoute une touche de couleur à la célébration.",
+        "<strong>Événement corporatif :</strong> une pause créative pour favoriser les échanges et offrir un moment différent aux équipes.",
+        "<strong>Célébration privée :</strong> une façon originale de rendre une occasion encore plus spéciale.",
+        "## Repartir avec un peu de soi",
+        "À la fin de l’expérience, chaque invité repart avec son bouquet. Mais au-delà des fleurs, il emporte un souvenir du moment vécu et de la création qu’il a imaginée.",
+        "Deux personnes peuvent utiliser les mêmes fleurs et repartir avec des bouquets complètement différents. C’est ce que nous aimons chez Floraly : voir chaque personne créer quelque chose à son image.",
+        "## Et si votre prochain événement fleurissait autrement ?",
+        "Chez Floraly, nous croyons que les plus beaux souvenirs naissent souvent des moments les plus simples : prendre le temps, créer de ses mains et partager une expérience avec les personnes qui nous entourent.",
+        "Notre flower bar est imaginé pour transformer ces instants en souvenirs fleuris, à votre image.",
+        "Vous imaginez l’occasion, nous créons l’expérience.",
+        "Envie d’intégrer un flower bar à votre prochain événement ? Contactez-nous pour imaginer ensemble une expérience Floraly qui vous ressemble.",
+        "<em>Floraly — Des fleurs à votre image.</em>"
+      ]
+    },
+    en: {
+      title: "The Flower Bar: An Experience That Brings People Together",
+      desc: "More than a floral display, the flower bar invites everyone to create their own bouquet and share a unique moment.",
+      body: [
+        "What if, instead of simply giving your guests flowers, you invited them to create their own?",
+        "A flower bar is much more than a pretty floral display. It’s an interactive experience that invites everyone to let their creativity speak, discover the world of flowers and leave with a bouquet made by their own hands.",
+        "Whether it’s for a birthday, a bridal shower, a wedding or a corporate event, a flower bar adds an original, memorable touch to any occasion.",
+        "## An Activity That Stands Out",
+        "When you host an event, you want to create an atmosphere where guests feel good and share beautiful moments. A flower bar fits that idea perfectly.",
+        "Everyone takes the time to choose their flowers, play with colours and put together their own bouquet. No experience is needed: just let your imagination guide you.",
+        "## Create, Exchange and Share",
+        "What makes a flower bar so special is also what happens around it.",
+        "People swap ideas, discover each other’s creations, find inspiration and enjoy creating together. It’s a lovely way to break the routine, encourage conversation and add a human dimension to an event.",
+        "## An Experience for Every Occasion",
+        "One of the great strengths of a flower bar is its versatility. It adapts to different events, moods and wishes.",
+        "A few occasions that are perfect for a flower bar:",
+        "<strong>Bridal shower and bachelorette party:</strong> a creative activity to share among friends.",
+        "<strong>Wedding:</strong> a personalized floral keepsake for your guests.",
+        "<strong>Birthday:</strong> a gathering activity that adds a touch of colour to the celebration.",
+        "<strong>Corporate event:</strong> a creative break that encourages connection and gives teams a different kind of moment.",
+        "<strong>Private celebration:</strong> an original way to make an occasion even more special.",
+        "## Leave with a Little Piece of Yourself",
+        "At the end of the experience, each guest leaves with their bouquet. But beyond the flowers, they take home a memory of the moment and of the creation they imagined.",
+        "Two people can use the same flowers and leave with completely different bouquets. That’s what we love at Floraly: seeing each person create something that looks like them.",
+        "## What if Your Next Event Bloomed Differently?",
+        "At Floraly, we believe the most beautiful memories often come from the simplest moments: taking the time, creating with your hands and sharing an experience with the people around you.",
+        "Our flower bar is designed to turn those moments into floral memories that look like you.",
+        "You imagine the occasion, we create the experience.",
+        "Want to add a flower bar to your next event? Contact us and let’s imagine a Floraly experience that suits you together.",
+        "<em>Floraly — Flowers, your way.</em>"
+      ]
+    }
   }
 ];
