@@ -1837,8 +1837,8 @@
     });
     var a = (page==='article' && state.article) ? findArticle(state.article) : null;
     document.title = (a ? pick(a, state.lang).title : CONTENT[state.lang].nav[page]) + ' · FLORALY';
-    if(page!=='article' && /^#journal\//.test(location.hash) && window.history && history.replaceState){
-      history.replaceState(null, '', location.pathname + location.search + (page==='home' ? '' : '#'+page));
+    if(page!=='article' && window.history && history.replaceState){
+      try{ history.replaceState(null, '', location.pathname + location.search + (page==='home' ? '' : '#'+page)); }catch(e){}
     }
     if(!skipScroll){ window.scrollTo({top:0, behavior:'auto'}); }
     closeMobileMenu();
