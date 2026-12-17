@@ -28,7 +28,10 @@ window.FLORALY_GALLERY = [
   { src: "assets/galerie-12.jpg", alt: { fr: "Bouquet dans une pochette kraft FLORALY avec ruban crème et carte « Et si les fleurs devenaient une expérience? »", en: "Bouquet in a FLORALY kraft pouch with a cream ribbon and a card reading “What if flowers became an experience?”" } },
   { src: "assets/instagram-2.jpg", alt: { fr: "Alstroemerias, œillets et roses du Bloom Bar devant un miroir en arche", en: "Alstroemeria, carnations and roses from the Bloom Bar in front of an arched mirror" } },
   { src: "assets/galerie-13.jpg", alt: { fr: "La table de création : pochettes kraft, rubans, sécateurs et cartes FLORALY", en: "The creation table: kraft pouches, ribbons, pruning shears and FLORALY cards" } },
-  { src: "assets/galerie-14.jpg", alt: { fr: "Deux personnes préparent un bouquet dans une pochette kraft devant une grande fenêtre", en: "Two people putting together a bouquet in a kraft pouch by a large window" } }
+  { src: "assets/galerie-14.jpg", alt: { fr: "Deux personnes préparent un bouquet dans une pochette kraft devant une grande fenêtre", en: "Two people putting together a bouquet in a kraft pouch by a large window" } },
+  { src: "assets/galerie-15.jpg", alt: { fr: "Bouquet d’hiver Floraly en papier kraft, roses rouges, lys blanc, pomme de pin et ruban bordeaux, posé sur le béton", en: "Floraly winter bouquet in kraft paper with red roses, white lily, pine cone and burgundy ribbon, resting on concrete" } },
+  { src: "assets/galerie-16.jpg", alt: { fr: "Gros plan d’un bouquet d’hiver : lys blanc, calla, roses rouges, baies et pomme de pin sur un mur de briques", en: "Close-up of a winter bouquet: white lily, calla, red roses, berries and pine cone against a brick wall" } },
+  { src: "assets/galerie-17.jpg", alt: { fr: "Bouquet d’hiver Floraly dans son emballage kraft avec autocollant, devant un mur de briques", en: "Floraly winter bouquet in its kraft wrapping with sticker, in front of a brick wall" } }
 ];
 
 /*
